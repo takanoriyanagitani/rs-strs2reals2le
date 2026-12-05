@@ -3,7 +3,15 @@ name = "rs-strs2reals2le"
 version = "0.1.0"
 edition = "2024"
 
+description = "Convert float strings to little-endian f32"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-strs2reals2le"
+documentation = "https://docs.rs/rs-strs2reals2le/latest"
+keywords = ["float", "binary", "conversion", "wasi", "string"]
+
 exclude = [
+  "strs2reals2le",
+  "strs2reals2le.wasm",
 ]
 
 [lints.rust]
